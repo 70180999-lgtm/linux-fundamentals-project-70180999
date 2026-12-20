@@ -45,3 +45,22 @@ Syeda Talia Abbas
 
 BS Robotics and Artificial Intelligence  
 The University of Lahore
+## Scheduled Automation
+
+The project uses Cron jobs for automatic maintenance:
+
+- Health Check: Runs every 5 minutes.
+- Backup: Runs daily at 2:00 AM.
+
+## Deployment Verification
+
+The following commands were used to verify deployment:
+
+- `docker ps` - Checks the running container.
+- `curl -I http://localhost` - Checks the website response.
+- `curl http://localhost/health.txt` - Checks website health.
+
+## Backup Management
+
+Website backups are stored in the `~/backups` directory.
+The backup script retains only the latest three backup files.
