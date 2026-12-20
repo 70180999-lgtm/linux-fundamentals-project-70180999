@@ -64,3 +64,21 @@ The following commands were used to verify deployment:
 
 Website backups are stored in the `~/backups` directory.
 The backup script retains only the latest three backup files.
+## Security Audit and Hardening Results
+
+The EC2 Ubuntu server was configured with the following security measures:
+
+- UFW firewall enabled with default deny incoming policy.
+- SSH root login disabled.
+- SSH password authentication disabled.
+- SSH public key authentication enabled.
+- Unattended security updates enabled.
+- Project scripts secured with 750 permissions.
+- Lynis security audit performed.
+- Chkrootkit malware scanner installed.
+
+### Lynis Audit Result
+
+Final recorded hardening index: 66
+
+Firewall and malware scanner detection were confirmed during the audit.
